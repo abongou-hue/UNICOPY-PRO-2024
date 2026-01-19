@@ -1,0 +1,3 @@
+"## Type de changement: feat|fix|docs|style|refactor|test|chore" 
+"## Sujet (max 50 chars): " 
+"## Description d‚taill‚e:" 

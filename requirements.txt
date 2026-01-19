@@ -1,0 +1,30 @@
+@"
+# UNICOPY-PRO 2024 - Dépendances principales
+# Optimisé pour Windows 10 Core 2 Duo
+
+# Interface
+tkinter==8.6                    # Inclus avec Python
+
+# Surveillance système
+psutil==5.9.5                   # Surveillance des ressources
+pywin32==305                    # API Windows
+WMI==1.5.1                      # Informations système Windows
+
+# Chiffrement (optionnel)
+cryptography==41.0.7            # Chiffrement AES
+
+# Tests
+pytest==7.4.3                   # Tests unitaires
+
+# Construction
+pyinstaller==5.13.2             # Création d'exécutable
+
+# Développement
+pylint==3.0.2                   # Analyse de code
+autopep8==2.0.4                 # Formatage de code
+
+# Facultatif (pour fonctionnalités avancées)
+schedule==1.2.0                 # Planification de tâches
+requests==2.31.0                # Requêtes HTTP (pour webhooks)
+boto3==1.34.0                   # AWS S3 (si besoin)
+"@ | Out-File -FilePath requirements.txt -Encoding UTF8
